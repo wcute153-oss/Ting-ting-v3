@@ -19,8 +19,8 @@ module.exports = {
 │ 🧸 Nɪᴄᴋ : ғᴀʜᴀᴅ
 │ 🎂 Aɢᴇ : 96+
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
-│ 🎓 Pʀᴏғᴇssɪᴏɴ : Job
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 1280
+│ 🎓 Pʀᴏғᴇssɪᴏɴ : Hatir-dim
+│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : Class - 2
 │ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ʙʀᴀʜᴍᴀɴʙᴀʀɪᴀ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
 │ 📘 Facebook : fb.com/AzyxRez
