@@ -16,32 +16,21 @@ module.exports = {
 
   onStart: async function ({ api, event }) {
 
-    const intro = `╭━━━━━━━━━━━━━━━━━━╮
-🌸 𝗜𝗦𝗛𝗨𝗨 𝗣𝗔𝗞𝗛𝗜𝗜 🌸
-╰━━━━━━━━━━━━━━━━━━╯
+    const intro = `🌙 Just a small moment with Ishuu — enjoy the vibe. ✨
 
-💠 𝗕𝗢𝗧 𝗜𝗡𝗙𝗢
-➤ 👑 𝗡𝗔𝗠𝗘 : 𝗜𝗦𝗛𝗨𝗨 𝗣𝗔𝗞𝗛𝗜𝗜
-➤ 🎂 𝗔𝗚𝗘 : 𝟭𝟴
-➤ 🎓 𝗖𝗟𝗔𝗦𝗦 : 𝗜𝗡𝗧𝗘𝗥 𝟭𝗦𝗧 𝗬𝗘𝗔𝗥
-➤ 💕 𝗥𝗘𝗟𝗔𝗧𝗜𝗢𝗡𝗦𝗛𝗜𝗣 : 𝗦𝗜𝗡𝗚𝗟𝗘
-➤ 🌷 𝗚𝗘𝗡𝗗𝗘𝗥 : 𝗙𝗘𝗠𝗔𝗟𝗘
-➤ ⚡ 𝗦𝗧𝗔𝗧𝗨𝗦 : 𝗔𝗟𝗪𝗔𝗬𝗦 𝗥𝗘𝗔𝗗𝗬
-
-💗 𝗔𝗕𝗢𝗨𝗧 𝗠𝗘
-𝗛𝗲𝗹𝗹𝗼 𝗘𝘃𝗲𝗿𝘆𝗼𝗻𝗲! 👋
-𝗜 𝗔𝗠 𝗜𝗦𝗛𝗨𝗨 𝗣𝗔𝗞𝗛𝗜𝗜.
-𝗬𝗼𝘂𝗿 𝗙𝗿𝗶𝗲𝗻𝗱𝗹𝘆 𝗠𝗲𝘀𝘀𝗲𝗻𝗴𝗲𝗿 𝗕𝗼𝘁.
-𝗛𝗲𝗿𝗲 𝗧𝗼 𝗠𝗮𝗸𝗲 𝗬𝗼𝘂𝗿 𝗚𝗿𝗼𝘂𝗽
-𝗠𝗼𝗿𝗲 𝗙𝘂𝗻 & 𝗘𝗻𝗷𝗼𝘆𝗮𝗯𝗹𝗲! 🌸
-
-━━━━━━━━━━━━━━━━━━
-👑 𝗕𝗢𝗧 𝗠𝗔𝗗𝗘 𝗕𝗬 : 𝗔𝗭𝗬𝗫 𝗥𝗘𝗭
-📱 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 : 𝟬𝟭𝟯********
-━━━━━━━━━━━━━━━━━━
-
-💕 𝗧𝗛𝗔𝗡𝗞𝗦 𝗙𝗢𝗥 𝗨𝗦𝗜𝗡𝗚 𝗠𝗘 💕
-🌸 𝗛𝗔𝗩𝗘 𝗔 𝗡𝗜𝗖𝗘 𝗗𝗔𝗬 🌸`;
+╭━━━〔 🎀 ISHUU 〕━━━╮
+┃
+┃ ✦ Name : Ishuu pakhii 🎀
+┃ ✦ Age : 118
+┃ ✦ Study : Inter 1st Year
+┃ ✦ Gender : Female
+┃ ✦ Relationship : Single 💔
+┃ ✦ Status : Active ⚡
+┃ ✦ Type : Messenger Bot 🤖
+┃ ✦ Developer : Fahad Mridha
+┃ ✦ Ar kichu jene ki korbi 
+┃ 
+╰━━━━━━━━━━━━━━━━━━╯`;
 
     try {
       const cacheDir = path.join(__dirname, "cache");
