@@ -35,7 +35,7 @@ module.exports = {
       const videoPath = path.join(cacheDir, "boss.mp4");
       if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir, { recursive: true });
 
-      const videoLink = "https://files.catbox.moe/86rlq6.mp4";
+      const videoLink = "https://files.catbox.moe/elu18q.mp4";
 
       const res = await axios.get(videoLink, { responseType: "arraybuffer" });
       fs.writeFileSync(videoPath, Buffer.from(res.data));
