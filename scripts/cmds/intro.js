@@ -42,7 +42,7 @@ module.exports = {
       }
 
       // Intro video
-      const videoLink = "https://files.catbox.moe/j8u24z.mp4";
+      const videoLink = "https://files.catbox.moe/nujq2m.mp4";
 
       const res = await axios.get(videoLink, {
         responseType: "arraybuffer",
