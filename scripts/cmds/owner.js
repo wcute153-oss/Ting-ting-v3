@@ -33,7 +33,7 @@ module.exports = {
       const imgPath = path.join(cacheDir, "owner.png");
       if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir, { recursive: true });
 
-      const imgLink = "https://files.catbox.moe/9h7ng5.jpg";
+      const imgLink = "https://files.catbox.moe/v6rpgw.gif";
       const res = await axios.get(imgLink, { responseType: "arraybuffer" });
       fs.writeFileSync(imgPath, Buffer.from(res.data));
 
